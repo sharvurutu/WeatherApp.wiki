@@ -1,4 +1,4 @@
-### * 1.Clone this project from git repository.
+* Clone this project from git repository.
 ### * 2.Import project in Eclipse.
 ### * 3.Add Apache tomcat server.
 ### * 4.Configure Build Path.
